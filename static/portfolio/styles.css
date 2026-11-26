@@ -293,91 +293,109 @@ h2 em {
 .hero-art {
   position: relative;
   display: grid;
-  min-height: 470px;
+  min-height: 490px;
   place-items: center;
 }
 
 .portrait-frame {
   position: relative;
   z-index: 1;
-  width: min(335px, 78%);
+  width: min(315px, 74%);
   padding: 10px;
   transform: rotate(2deg);
-  border: 1px solid rgb(255 255 255 / 90%);
+  border: 1px solid rgb(255 255 255 / 95%);
   border-radius: 190px 190px 145px 145px;
-  background: rgb(255 253 250 / 48%);
+  background: rgb(255 253 250 / 88%);
   box-shadow: 0 26px 65px rgb(106 81 104 / 12%);
 }
 
-.portrait-illustration {
+.portrait-photo {
   display: block;
   width: 100%;
-  height: auto;
-  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 15%;
   border-radius: 180px 180px 135px 135px;
-}
-
-.portrait-caption {
-  position: absolute;
-  right: -56px;
-  bottom: 69px;
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  transform: rotate(-2deg);
-  color: #685c67;
-  font-family: var(--serif);
-  font-size: 12px;
-  font-style: italic;
-}
-
-.caption-line {
-  width: 26px;
-  height: 1px;
-  background: var(--deep-plum);
+  background: #fff;
 }
 
 .art-orbit {
   position: absolute;
-  border: 1px solid rgb(200 162 200 / 48%);
   border-radius: 50%;
+  pointer-events: none;
 }
 
 .orbit-one {
   width: 410px;
   height: 410px;
+  border: 1px dashed rgb(200 162 200 / 55%);
 }
 
 .orbit-two {
-  width: 470px;
-  height: 470px;
-  border-color: rgb(244 167 187 / 32%);
+  width: 472px;
+  height: 472px;
+  border: 1px solid rgb(244 167 187 / 38%);
 }
 
-.art-sparkle {
+.orbit-badge {
   position: absolute;
-  z-index: 2;
-  color: var(--deep-plum);
-  font-size: 24px;
+  z-index: 3;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 95%);
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 10px 26px rgb(106 81 104 / 13%);
+  transition: transform .25s ease, box-shadow .25s ease;
 }
 
-.sparkle-one {
-  top: 71px;
-  right: 68px;
+.orbit-badge:hover {
+  transform: translateY(-3px) scale(1.06);
+  box-shadow: 0 14px 30px rgb(106 81 104 / 18%);
 }
 
-.sparkle-two {
-  bottom: 55px;
-  left: 45px;
-  color: #c58698;
-  font-size: 17px;
+.badge-figma {
+  top: 22px;
+  left: 16%;
+}
+
+.badge-ps {
+  top: 48px;
+  right: 17%;
+}
+
+.badge-video {
+  top: 46%;
+  right: 6%;
+}
+
+.badge-js {
+  right: 16%;
+  bottom: 42px;
+}
+
+.badge-html {
+  bottom: 34px;
+  left: 34%;
+}
+
+.badge-css {
+  bottom: 104px;
+  left: 7%;
+}
+
+.badge-django {
+  top: 40%;
+  left: 5%;
 }
 
 .art-stamp {
   position: absolute;
   z-index: 2;
-  right: 8px;
-  bottom: 50px;
+  right: 2px;
+  bottom: 42px;
   display: flex;
   width: 95px;
   height: 95px;
@@ -1343,25 +1361,54 @@ h2 em {
     height: 355px;
   }
 
-  .sparkle-one {
-    top: 49px;
-    right: 16%;
+  .orbit-badge {
+    width: 36px;
+    height: 36px;
   }
 
-  .sparkle-two {
-    bottom: 31px;
-    left: 13%;
+  .orbit-badge svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .badge-figma {
+    top: 14px;
+    left: 12%;
+  }
+
+  .badge-ps {
+    top: 32px;
+    right: 12%;
+  }
+
+  .badge-video {
+    top: 44%;
+    right: 3%;
+  }
+
+  .badge-js {
+    right: 18%;
+    bottom: 24px;
+  }
+
+  .badge-html {
+    bottom: 22px;
+    left: 33%;
+  }
+
+  .badge-css {
+    bottom: 84px;
+    left: 4%;
+  }
+
+  .badge-django {
+    top: 38%;
+    left: 2%;
   }
 
   .art-stamp {
-    right: 5%;
-    bottom: 21px;
-  }
-
-  .portrait-caption {
-    right: -45px;
-    bottom: 49px;
-    font-size: 10px;
+    right: 2%;
+    bottom: 18px;
   }
 
   .scroll-cue {
